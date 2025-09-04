@@ -22,8 +22,6 @@ public class DamageInfoUpdater : MonoBehaviour
         TextMesh.alignment = TextAlignmentOptions.TopLeft;
         TextMesh.SetText(string.Empty);
         TextMesh.rectTransform.localScale = Vector3.zero;
-
-        this.StartCoroutine(UpdateTextCoroutine());
     }
 
     private void FixedUpdate()
@@ -36,17 +34,7 @@ public class DamageInfoUpdater : MonoBehaviour
         if (Status)
         {
             timer += Time.fixedDeltaTime;
-        }
-    }
-
-    private IEnumerator UpdateTextCoroutine()
-    {
-        var yielder = new WaitForSecondsRealtime(0.05f);
-        while (true)
-        {
-            if (Status)
-                UpdateDamageInfo();
-            yield return yielder;
+            UpdateDamageInfo();
         }
     }
 

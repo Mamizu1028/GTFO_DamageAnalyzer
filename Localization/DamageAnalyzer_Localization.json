@@ -1,0 +1,338 @@
+{
+  "Internal": {
+    "FeatureSettingsTexts": {
+      "Hikaria.DamageAnalyzer.Features.DamageAnalyzer.Name": {
+        "FName": {
+          "English": "Damage Analyzer",
+          "Chinese": "伤害分析器",
+          "French": null,
+          "Italian": null,
+          "German": null,
+          "Spanish": null,
+          "Russian": null,
+          "Portuguese_Brazil": null,
+          "Polish": null,
+          "Japanese": null,
+          "Korean": null
+        }
+      },
+      "Hikaria.DamageAnalyzer.Features.DamageAnalyzer+DamageAnalyzerSetting.LastingTime": {
+        "FSDisplayName": {
+          "English": "Lasting Time",
+          "Chinese": "持续时间",
+          "French": null,
+          "Italian": null,
+          "German": null,
+          "Spanish": null,
+          "Russian": null,
+          "Portuguese_Brazil": null,
+          "Polish": null,
+          "Japanese": null,
+          "Korean": null
+        }
+      },
+      "Hikaria.DamageAnalyzer.Features.DamageAnalyzer+DamageAnalyzerSetting.BarFontSize": {
+        "FSDisplayName": {
+          "English": "Bar Font Size",
+          "Chinese": "生命值条字体大小",
+          "French": null,
+          "Italian": null,
+          "German": null,
+          "Spanish": null,
+          "Russian": null,
+          "Portuguese_Brazil": null,
+          "Polish": null,
+          "Japanese": null,
+          "Korean": null
+        }
+      },
+      "Hikaria.DamageAnalyzer.Features.DamageAnalyzer+DamageAnalyzerSetting.HintFontSize": {
+        "FSDisplayName": {
+          "English": "Extra Info Font Size",
+          "Chinese": "额外信息字体大小",
+          "French": null,
+          "Italian": null,
+          "German": null,
+          "Spanish": null,
+          "Russian": null,
+          "Portuguese_Brazil": null,
+          "Polish": null,
+          "Japanese": null,
+          "Korean": null
+        }
+      },
+      "Hikaria.DamageAnalyzer.Features.DamageAnalyzer+DamageAnalyzerSetting.BarLength": {
+        "FSDisplayName": {
+          "English": "HP Bar Length",
+          "Chinese": "生命值条长度",
+          "French": null,
+          "Italian": null,
+          "German": null,
+          "Spanish": null,
+          "Russian": null,
+          "Portuguese_Brazil": null,
+          "Polish": null,
+          "Japanese": null,
+          "Korean": null
+        }
+      },
+      "Hikaria.DamageAnalyzer.Features.DamageAnalyzer+DamageAnalyzerSetting.OffsetX": {
+        "FSDisplayName": {
+          "English": "Offset X",
+          "Chinese": "水平偏移量",
+          "French": null,
+          "Italian": null,
+          "German": null,
+          "Spanish": null,
+          "Russian": null,
+          "Portuguese_Brazil": null,
+          "Polish": null,
+          "Japanese": null,
+          "Korean": null
+        }
+      },
+      "Hikaria.DamageAnalyzer.Features.DamageAnalyzer+DamageAnalyzerSetting.OffsetY": {
+        "FSDisplayName": {
+          "English": "Offset Y",
+          "Chinese": "垂直偏移量",
+          "French": null,
+          "Italian": null,
+          "German": null,
+          "Spanish": null,
+          "Russian": null,
+          "Portuguese_Brazil": null,
+          "Polish": null,
+          "Japanese": null,
+          "Korean": null
+        }
+      },
+      "Hikaria.DamageAnalyzer.Features.DamageAnalyzer+DamageAnalyzerSetting.ShowHints": {
+        "FSDisplayName": {
+          "English": "Show Extra Info",
+          "Chinese": "显示额外信息",
+          "French": null,
+          "Italian": null,
+          "German": null,
+          "Spanish": null,
+          "Russian": null,
+          "Portuguese_Brazil": null,
+          "Polish": null,
+          "Japanese": null,
+          "Korean": null
+        }
+      },
+      "Hikaria.DamageAnalyzer.Features.DamageAnalyzer+DamageAnalyzerSetting.ShowHPBar": {
+        "FSDisplayName": {
+          "English": "Show HP Bar",
+          "Chinese": "显示生命值条",
+          "French": null,
+          "Italian": null,
+          "German": null,
+          "Spanish": null,
+          "Russian": null,
+          "Portuguese_Brazil": null,
+          "Polish": null,
+          "Japanese": null,
+          "Korean": null
+        }
+      },
+      "Hikaria.DamageAnalyzer.Features.DamageAnalyzer+DamageAnalyzerSetting.ShowName": {
+        "FSDisplayName": {
+          "English": "Show Enemy Name",
+          "Chinese": "显示敌人名称",
+          "French": null,
+          "Italian": null,
+          "German": null,
+          "Spanish": null,
+          "Russian": null,
+          "Portuguese_Brazil": null,
+          "Polish": null,
+          "Japanese": null,
+          "Korean": null
+        }
+      },
+      "Hikaria.DamageAnalyzer.Features.DamageAnalyzer+DamageAnalyzerSetting.ShowLimb": {
+        "FSDisplayName": {
+          "English": "Show Limb",
+          "Chinese": "显示命中部位",
+          "French": null,
+          "Italian": null,
+          "German": null,
+          "Spanish": null,
+          "Russian": null,
+          "Portuguese_Brazil": null,
+          "Polish": null,
+          "Japanese": null,
+          "Korean": null
+        }
+      },
+      "Hikaria.DamageAnalyzer.Features.DamageAnalyzer+DamageAnalyzerSetting.ShowDamage": {
+        "FSDisplayName": {
+          "English": "Show Damage",
+          "Chinese": "显示造成伤害",
+          "French": null,
+          "Italian": null,
+          "German": null,
+          "Spanish": null,
+          "Russian": null,
+          "Portuguese_Brazil": null,
+          "Polish": null,
+          "Japanese": null,
+          "Korean": null
+        }
+      },
+      "Hikaria.DamageAnalyzer.Features.DamageAnalyzer+DamageAnalyzerSetting.ShowSentryDamage": {
+        "FSDisplayName": {
+          "English": "Show Sentry Damage",
+          "Chinese": "显示哨戒炮台伤害",
+          "French": null,
+          "Italian": null,
+          "German": null,
+          "Spanish": null,
+          "Russian": null,
+          "Portuguese_Brazil": null,
+          "Polish": null,
+          "Japanese": null,
+          "Korean": null
+        },
+        "FSDescription": {
+          "English": "Only works when host installed this plugin.",
+          "Chinese": "仅当房主也安装了本插件才能显示。",
+          "French": null,
+          "Italian": null,
+          "German": null,
+          "Spanish": null,
+          "Russian": null,
+          "Portuguese_Brazil": null,
+          "Polish": null,
+          "Japanese": null,
+          "Korean": null
+        }
+      },
+      "Hikaria.DamageAnalyzer.Features.DamageAnalyzer+DamageAnalyzerSetting.BarFillChar_Remaining": {
+        "FSDisplayName": {
+          "English": "HP Bar Char (Remain)",
+          "Chinese": "生命值条剩余表示字符",
+          "French": null,
+          "Italian": null,
+          "German": null,
+          "Spanish": null,
+          "Russian": null,
+          "Portuguese_Brazil": null,
+          "Polish": null,
+          "Japanese": null,
+          "Korean": null
+        }
+      },
+      "Hikaria.DamageAnalyzer.Features.DamageAnalyzer+DamageAnalyzerSetting.BarFillChar_Lost": {
+        "FSDisplayName": {
+          "English": null,
+          "Chinese": null,
+          "French": null,
+          "Italian": null,
+          "German": null,
+          "Spanish": null,
+          "Russian": null,
+          "Portuguese_Brazil": null,
+          "Polish": null,
+          "Japanese": null,
+          "Korean": null
+        }
+      },
+      "Hikaria.DamageAnalyzer.Features.DamageAnalyzer+DamageAnalyzerSetting.TextColor": {
+        "FSDisplayName": {
+          "English": "Text Color",
+          "Chinese": "文本颜色",
+          "French": null,
+          "Italian": null,
+          "German": null,
+          "Spanish": null,
+          "Russian": null,
+          "Portuguese_Brazil": null,
+          "Polish": null,
+          "Japanese": null,
+          "Korean": null
+        }
+      }
+    },
+    "FeatureSettingsEnumTexts": {},
+    "ExtraTexts": [
+      {
+        "UntranslatedText": "Kill!",
+        "Description": "",
+        "ID": 1,
+        "Languages": {
+          "English": "Kill!",
+          "Chinese": "击杀！"
+        }
+      },
+      {
+        "UntranslatedText": "Immortal!",
+        "Description": "",
+        "ID": 2,
+        "Languages": {
+          "English": "Immortal!",
+          "Chinese": "无敌！"
+        }
+      },
+      {
+        "UntranslatedText": "Unknown",
+        "Description": "",
+        "ID": 3,
+        "Languages": {
+          "English": "Unknown",
+          "Chinese": "未知"
+        }
+      },
+      {
+        "UntranslatedText": "Armor!",
+        "Description": "",
+        "ID": 4,
+        "Languages": {
+          "English": "Armor!",
+          "Chinese": "装甲！"
+        }
+      },
+      {
+        "UntranslatedText": "Crit!",
+        "Description": "",
+        "ID": 5,
+        "Languages": {
+          "English": "Crit!",
+          "Chinese": "暴击！"
+        }
+      },
+      {
+        "UntranslatedText": "Backmulti!",
+        "Description": "",
+        "ID": 6,
+        "Languages": {
+          "English": "Backmulti!",
+          "Chinese": "后背加成！"
+        }
+      },
+      {
+        "UntranslatedText": "Sleepmulti!",
+        "Description": "",
+        "ID": 7,
+        "Languages": {
+          "English": "Sleepmulti!",
+          "Chinese": "沉睡加成！"
+        }
+      },
+      {
+        "UntranslatedText": "Limb",
+        "Description": "",
+        "ID": 8,
+        "Languages": {
+          "English": "Limb",
+          "Chinese": "部位"
+        }
+      }
+    ]
+  },
+  "External": {
+    "ExternalFeatureSettingsTexts": {},
+    "ExternalEnumTexts": {}
+  }
+}

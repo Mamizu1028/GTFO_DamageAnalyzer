@@ -1,0 +1,86 @@
+[
+  {
+    "Contain": "chest",
+    "Name": "胸部"
+  },
+  {
+    "Contain": "head",
+    "Name": "头部"
+  },
+  {
+    "Contain": "hip",
+    "Name": "臀部"
+  },
+  {
+    "Contain": "spine",
+    "Name": "背部"
+  },
+  {
+    "Contain": "neck",
+    "Name": "脖子"
+  },
+  {
+    "Contain": "sack",
+    "Name": "包"
+  },
+  {
+    "Contain": "armor",
+    "Name": "装甲"
+  },
+  {
+    "Contain": "leftlowerarm",
+    "Name": "左前臂"
+  },
+  {
+    "Contain": "leftupperarm",
+    "Name": "左大臂"
+  },
+  {
+    "Contain": "rightlowerarm",
+    "Name": "右前臂"
+  },
+  {
+    "Contain": "rightupperarm",
+    "Name": "右大臂"
+  },
+  {
+    "Contain": "leftlowerleg",
+    "Name": "左小腿"
+  },
+  {
+    "Contain": "leftupperleg",
+    "Name": "左大腿"
+  },
+  {
+    "Contain": "rightlowerleg",
+    "Name": "右小腿"
+  },
+  {
+    "Contain": "rightupperleg",
+    "Name": "右大腿"
+  },
+  {
+    "Contain": "weak",
+    "Name": "弱点"
+  },
+  {
+    "Contain": "normal",
+    "Name": "躯干"
+  },
+  {
+    "Contain": "passthrough",
+    "Name": "装甲"
+  },
+  {
+    "Contain": "collider",
+    "Name": "装甲"
+  },
+  {
+    "Contain": "leftshoulder",
+    "Name": "左肩"
+  },
+  {
+    "Contain": "rightshoulder",
+    "Name": "右肩"
+  }
+]
