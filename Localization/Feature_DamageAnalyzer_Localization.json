@@ -1,6 +1,6 @@
-{
+﻿{
   "Internal": {
-    "FeatureSettingsTexts": {
+    "FeatureSettingTexts": {
       "Hikaria.DamageAnalyzer.Features.DamageAnalyzer.Name": {
         "FName": {
           "English": "Damage Analyzer",
@@ -255,84 +255,68 @@
         }
       }
     },
-    "FeatureSettingsEnumTexts": {},
-    "ExtraTexts": [
-      {
-        "UntranslatedText": "Kill!",
-        "Description": "",
-        "ID": 1,
-        "Languages": {
-          "English": "Kill!",
-          "Chinese": "击杀！"
-        }
-      },
-      {
-        "UntranslatedText": "Immortal!",
-        "Description": "",
-        "ID": 2,
-        "Languages": {
-          "English": "Immortal!",
-          "Chinese": "无敌！"
-        }
-      },
-      {
-        "UntranslatedText": "Unknown",
-        "Description": "",
-        "ID": 3,
-        "Languages": {
-          "English": "Unknown",
-          "Chinese": "未知"
-        }
-      },
-      {
-        "UntranslatedText": "Armor!",
-        "Description": "",
-        "ID": 4,
-        "Languages": {
-          "English": "Armor!",
-          "Chinese": "装甲！"
-        }
-      },
-      {
-        "UntranslatedText": "Crit!",
-        "Description": "",
-        "ID": 5,
-        "Languages": {
-          "English": "Crit!",
-          "Chinese": "暴击！"
-        }
-      },
-      {
-        "UntranslatedText": "Backmulti!",
-        "Description": "",
-        "ID": 6,
-        "Languages": {
-          "English": "Backmulti!",
-          "Chinese": "后背加成！"
-        }
-      },
-      {
-        "UntranslatedText": "Sleepmulti!",
-        "Description": "",
-        "ID": 7,
-        "Languages": {
-          "English": "Sleepmulti!",
-          "Chinese": "沉睡加成！"
-        }
-      },
-      {
-        "UntranslatedText": "Limb",
-        "Description": "",
-        "ID": 8,
-        "Languages": {
-          "English": "Limb",
-          "Chinese": "部位"
-        }
-      }
-    ]
+    "EnumTexts": {}
   },
   "External": {
-    "ExternalFeatureSettingsTexts": {},
-    "ExternalEnumTexts": {}
+    "FeatureSettingTexts": {},
+    "EnumTexts": {}
+  },
+  "GenericTexts": {
+    "1": {
+      "Comment": "Kill!",
+      "Data": {
+        "English": "Kill!",
+        "Chinese": "击杀！"
+      }
+    },
+    "2": {
+      "Comment": "Immortal!",
+      "Data": {
+        "English": "Immortal!",
+        "Chinese": "无敌！"
+      }
+    },
+    "3": {
+      "Comment": "Unknown",
+      "Data": {
+        "English": "Unknown",
+        "Chinese": "未知"
+      }
+    },
+    "4": {
+      "Comment": "Armor!",
+      "Data": {
+        "English": "Armor!",
+        "Chinese": "装甲！"
+      }
+    },
+    "5": {
+      "Comment": "Crit!",
+      "Data": {
+        "English": "Crit!",
+        "Chinese": "暴击！"
+      }
+    },
+    "6": {
+      "Comment": "Backmulti!",
+      "Data": {
+        "English": "Backmulti!",
+        "Chinese": "后背加成！"
+      }
+    },
+    "7": {
+      "Comment": "Sleepmulti!",
+      "Data": {
+        "English": "Sleepmulti!",
+        "Chinese": "沉睡加成！"
+      }
+    },
+    "8": {
+      "Comment": "Limb",
+      "Data": {
+        "English": "Limb",
+        "Chinese": "部位"
+      }
+    }
   }
 }

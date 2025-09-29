@@ -6,6 +6,6 @@
 
         public const string NAME = "DamageAnalyzer";
 
-        public const string VERSION = "1.4.0";
+        public const string VERSION = "2.0.0";
     }
 }

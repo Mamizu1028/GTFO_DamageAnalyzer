@@ -1,7 +1,4 @@
-﻿using BepInEx.Unity.IL2CPP.Utils;
-using System;
-using System.Collections;
-using System.Text;
+﻿using System.Text;
 using TMPro;
 using UnityEngine;
 using static Hikaria.DamageAnalyzer.Managers.TranslateManager;

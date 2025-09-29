@@ -5,14 +5,14 @@ namespace Hikaria.DamageAnalyzer.Managers;
 
 internal static class TranslateManager
 {
-    public static string KILL => Features.DamageAnalyzer.Localization.Get(1);
-    public static string IMMORTAL => Features.DamageAnalyzer.Localization.Get(2);
-    public static string UNKNOWN => Features.DamageAnalyzer.Localization.Get(3);
-    public static string ARMOR => Features.DamageAnalyzer.Localization.Get(4);
-    public static string CRIT => Features.DamageAnalyzer.Localization.Get(5);
-    public static string BACKMULTI => Features.DamageAnalyzer.Localization.Get(6);
-    public static string SLEEPMULTI => Features.DamageAnalyzer.Localization.Get(7);
-    public static string HITPOSITION_DESC => Features.DamageAnalyzer.Localization.Get(8);
+    public static string KILL => Features.DamageAnalyzer.Localization.GetById(1);
+    public static string IMMORTAL => Features.DamageAnalyzer.Localization.GetById(2);
+    public static string UNKNOWN => Features.DamageAnalyzer.Localization.GetById(3);
+    public static string ARMOR => Features.DamageAnalyzer.Localization.GetById(4);
+    public static string CRIT => Features.DamageAnalyzer.Localization.GetById(5);
+    public static string BACKMULTI => Features.DamageAnalyzer.Localization.GetById(6);
+    public static string SLEEPMULTI => Features.DamageAnalyzer.Localization.GetById(7);
+    public static string HITPOSITION_DESC => Features.DamageAnalyzer.Localization.GetById(8);
 
     public static string EnemyName(uint id)
     {

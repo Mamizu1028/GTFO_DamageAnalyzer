@@ -3,8 +3,6 @@ using Hikaria.Core;
 using Hikaria.Core.SNetworkExt;
 using Hikaria.DamageAnalyzer.Handlers;
 using SNetwork;
-using System.Collections.Generic;
-using System.Linq;
 using UnityEngine;
 
 namespace Hikaria.DamageAnalyzer.Managers;
@@ -13,7 +11,7 @@ public static class DamageInfoManager
 {
     public static void Setup()
     {
-        m_packet = SNetExt_AuthorativeAction<pDamageInfo>.Create(typeof(pDamageInfo).FullName, ReceiveDamageInfo, null, p => CoreAPI.IsPlayerInstalledMod(p, PluginInfo.GUID), SNet_ChannelType.GameNonCritical);
+        m_packet = SNetExt_AuthorativeAction<pDamageInfo>.Create(typeof(pDamageInfo).FullName, ReceiveDamageInfo, null, p => CoreAPI.IsPlayerInstalledMod(p, PluginInfo.GUID, "2.x.x"), SNet_ChannelType.GameNonCritical);
     }
 
     public static void SendDamageInfo(BasicDamageInfo damageInfo, SNet_Player player)
@@ -81,7 +79,7 @@ public static class DamageInfoManager
             }
             realDamage = AgentModifierManager.ApplyModifier(enemy, AgentModifier.ProjectileResistance, OriginalBulletDamage[player.Lookup]); // 敌人的炮弹抗性
         }
-        else
+        else if (damageType == DamageType.Melee)
         {
             realDamage = AgentModifierManager.ApplyModifier(enemy, AgentModifier.MeleeResistance, realDamage); // 敌人的近战抗性
             if (isSleepMulti)
